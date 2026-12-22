@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pphill00.github.io/sitemap.xml
+Sitemap: https://pphill00.github.io/truck-drawer-planner/sitemap.xml
